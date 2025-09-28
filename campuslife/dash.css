@@ -1,0 +1,241 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 20px;
+}
+
+#body{
+    border-radius: 30px;
+    box-shadow: 10px 20px 40px;
+}
+
+#bodymodal{
+    border-radius: 30px;
+    box-shadow: 10px 20px 40px;
+}
+
+#body{
+    width: 100vw;
+    height: 150vh;
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    
+}
+#body #body1{
+    width: 75%;
+    height: 100%;
+    /* border: 1px solid black; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    line-height: 15px;
+}
+
+#body #body1 #info1{
+    width: 100%;
+    height: 15%;
+    /* border: 1px solid black; */
+}
+
+#body #body1 #info2{
+    width: 100%;
+    height: 80%;
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+}
+#body #body1 #info2 #b{
+    width: 30%;
+    height: 45%;
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    flex-direction: column;
+    box-shadow: 10px 10px 20px;
+}
+#body #body1 #info2 #b .v{
+    width: 80%;
+    height: 10%;
+    /* border: 1px solid black; */
+}
+#body #body1 #info2 #b .i{
+    width: 80%;
+    height: 80%;
+    /* border: 1px solid black; */
+}
+#body #body1 #info2 #b .k{
+    width: 80%;
+    height: 10%;
+    /* border: 1px solid black; */
+}
+
+#body #body1 #info2 #b .a{
+    width: 80%;
+    height: 80%;
+    /* border: 1px solid black; */
+}
+
+#a1{
+    width: 20%;
+    height: 80%;
+}
+
+#a2{
+    width: 80%;
+    height: 80%;
+}
+
+#body #body1 #info2 #b .s{
+    width: 80%;
+    height: 10%;
+    /* border: 1px solid black; */
+}
+
+#body #body1 #info2 #b .h{
+    width: 80%;
+    height: 80%;
+    /* border: 1px solid black; */
+}
+
+#h1{
+    width: 60%;
+    height: 80%;
+}
+#h2{
+    width: 20%;
+    height: 80%;
+}
+
+#body #body1 #info2 #b .p{
+    width: 80%;
+    height: 10%;
+    /* border: 1px solid black; */
+}
+
+#body #body1 #info2 #b .r{
+    width: 80%;
+    height: 80%;
+    /* border: 1px solid black; */
+}
+
+.r .r1{
+    height: 15%;
+    width: 100%;
+}
+.r .r1 .r12{
+   font-size: 12px;
+}
+
+#body #body1 #info2 #b .t{
+    width: 80%;
+    height: 10%;
+    /* border: 1px solid black; */
+}
+
+#body #body1 #info2 #b .u{
+    width: 80%;
+    height: 80%;
+    /* border: 1px solid black; */
+
+}
+
+#body #body1 #info2 #b .y{
+    width: 80%;
+    height: 10%;
+    /* border: 1px solid black; */
+}
+
+#body #body1 #info2 #b .z{
+    width: 80%;
+    height: 80%;
+    /* border: 1px solid black; */
+    box-shadow: 5px 5px 10px;
+}
+
+#z1{
+    background-image: url(images/post.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#body #body2{
+    width: 25%;
+    height: 100%;
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-direction: column;
+}
+
+#body21{
+    width: 90%;
+    height: 10%;
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+
+}
+#body22{
+    width: 90%;
+    height: 40%;
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: column;
+    /* box-shadow: 10px 10px 20px; */
+}
+#body23{
+    width: 90%;
+    height: 40%;
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: column;
+    /* box-shadow: 10px 10px 20px; */
+}
+#ram{
+    width: 100%;
+    height: 15%;
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#ram2{
+    width: 100%;
+    height: 75%;
+    /* border: 1px solid black; */
+}
+#ram2 p{
+    font-size: 18px;
+}
+#ram3{
+    width: 100%;
+    height: 15%;
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#ram4{
+    width: 100%;
+    height: 75%;
+    /* border: 1px solid black; */
+}
+#ram4 p{
+    font-size: 18px;
+}

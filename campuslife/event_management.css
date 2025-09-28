@@ -1,0 +1,22 @@
+/* General styles for the event management page */
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* NEW RULE: Sets the main heading color to green and makes it bold */
+main h1 {
+    color: var(--bs-success);
+    font-weight: bold;
+}
+
+.card-header {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #dee2e6;
+}
+
+/* Custom styling for form controls */
+.form-control:focus, .form-select:focus {
+    border-color: #198754; /* Bootstrap success green */
+    box-shadow: 0 0 0 0.25rem rgba(25, 135, 84, 0.25);
+}

@@ -1,0 +1,65 @@
+body {
+    background-color: #f8f9fa;
+}
+
+header {
+    width: 100vw;
+    height: 11vh;
+    display: flex;
+    justify-content: space-between;
+    position: sticky;
+    top: 0px;
+    background-color: white;
+    z-index: 1000;
+}
+
+.a {
+    width: 20%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header .a .name a {
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: italic;
+}
+
+.logo {
+    width: 35%;
+    height: 85%;
+    background-image: url(images/Gemini_Generated_Image_neen09neen09neen.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.nav {
+    width: 75%;
+    height: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.nav a {
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.nav #hover:hover {
+    transform: scale(1.1);
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+
+.notice-form-card, .card {
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.table thead th {
+    background-color: #e9ecef;
+}

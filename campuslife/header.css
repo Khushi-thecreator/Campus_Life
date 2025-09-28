@@ -1,0 +1,13 @@
+/* Styles for the header on logged-in pages */
+.nav {
+    width: 75%;
+    justify-content: space-evenly;
+}
+
+.nav a {
+    font-size: 16px;
+}
+
+.nav a i {
+    font-size: 20px;
+}

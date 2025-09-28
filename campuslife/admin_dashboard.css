@@ -1,0 +1,5 @@
+/* Sets the main heading color to green and makes it bold */
+main h1 {
+    color: var(--bs-success);
+    font-weight: bold;
+}
